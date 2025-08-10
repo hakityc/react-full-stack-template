@@ -11,10 +11,16 @@
     "build:server": "cd server && pnpm run build",
     "install:all": "pnpm install && cd client && pnpm install && cd ../server && pnpm install"
   },
-  "keywords": ["food", "react", "hono", "prisma"],
+  "keywords": [
+    "food",
+    "react",
+    "hono",
+    "prisma"
+  ],
   "author": "",
   "license": "MIT",
   "devDependencies": {
+    "@biomejs/biome": "2.1.4",
     "concurrently": "^8.2.2"
   },
   "packageManager": "pnpm@8.15.0"
